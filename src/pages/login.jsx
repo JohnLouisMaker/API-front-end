@@ -1,11 +1,14 @@
 import { useState } from "react";
 import Footer from "../components/footer";
+import { useNavigate } from "react-router-dom";
 
 export default function Login() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState([]);
   const [loading, setLoading] = useState(false);
+
+  const navigate = useNavigate();
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -52,6 +55,8 @@ export default function Login() {
     } finally {
       setLoading(false);
     }
+
+    navigate("/dashboard");
   };
 
   return (
@@ -107,7 +112,7 @@ export default function Login() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full bg-blue-600 hover:bg-blue-700 disabled:bg-blue-400 text-white font-semibold py-2 rounded-md transition"
+              className="w-full bg-blue-800 hover:bg-blue-600 disabled:bg-blue-400 text-white font-semibold py-2 rounded-md transition"
             >
               {loading ? "Entrando..." : "Entrar"}
             </button>

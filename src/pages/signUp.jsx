@@ -77,9 +77,9 @@ export default function SignUp() {
   return (
     <div className="flex flex-col md:flex-row items-center justify-center gradient min-h-screen px-[12%] gap-12">
       <section className="hidden md:flex flex-1 justify-center items-center text-center">
-        <h1 className="text-2xl md:text-3xl font-bold text-white max-w-md">
-          Crie sua conta e explore o{" "}
-          <span className="text-cyan-400">Node + React</span>
+        <h1 className="font-nexa text-left text-2xl md:text-3xl font-bold text-white max-w-md">
+          Crie sua conta e explore essa API Inicial{" "}
+          <span className="text-green-400">NODE <span className="font-bellota"> +</span> EXPRESS</span>
         </h1>
       </section>
 
