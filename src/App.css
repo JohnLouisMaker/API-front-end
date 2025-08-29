@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+
+
+@font-face {
+    font-family: 'Figtree'; ;
+    src: url("assets/VarelaRound-Regular.ttf");
+}
+
+@font-face {
+    font-family: 'Bellota'; ;
+    src: url('assets/BellotaText-Bold.ttf');
+}
+
+@font-face {
+    font-family: 'NexaRustSans';
+    src: url('assets/fonts/NexaRustSans-Black.otf');
+}
+@theme {
+    --font-figtree: 'Figtree';
+    --font-bellota: 'Bellota';
+    --font-nexa: 'NexaRustSans';
+}
+
+body {
+    background: linear-gradient(-45deg, #080d39, #001546, #0c0029, #000000);
+    background-size: 400% 400%;
+    animation: gradient 15s ease infinite;
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    70% {
+        background-position: 100% 100%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
